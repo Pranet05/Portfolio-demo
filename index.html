@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pranet Pattem | Frontend Architect</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=General+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">PRANET.PATTEM</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </label>
+
+      <nav class="navbar-overlay">
+        <ul class="nav-links">
+          <li>
+            <a href="#home" onclick="closeMenu()"
+              ><span class="nav-num">01.</span> HOME</a
+            >
+          </li>
+          <li>
+            <a href="#about" onclick="closeMenu()"
+              ><span class="nav-num">02.</span> ABOUT</a
+            >
+          </li>
+          <li>
+            <a href="#skills" onclick="closeMenu()"
+              ><span class="nav-num">03.</span> STACK</a
+            >
+          </li>
+          <li>
+            <a href="#work" onclick="closeMenu()"
+              ><span class="nav-num">04.</span> WORK</a
+            >
+          </li>
+          <li>
+            <a href="#contact" onclick="closeMenu()"
+              ><span class="nav-num">05.</span> CONTACT</a
+            >
+          </li>
+        </ul>
+        <div class="nav-social">
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home" class="section hero-section">
+      <div class="noise-overlay"></div>
+      <div class="bg-grid"></div>
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <div class="badge-container">
+            <span class="status-badge">
+              <span class="pulse-dot"></span>
+              Available for Projects
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-line">Crafting</span>
+            <span class="title-line gradient-text">Exceptional</span>
+            <span class="title-line">Digital Experiences</span>
+          </h1>
+
+          <p class="hero-description">
+            Frontend architect specializing in React ecosystems, performance
+            optimization, and design systems. Building products that users love,
+            pixel by pixel.
+          </p>
+
+          <div class="cmd-line">
+            <span class="prompt">→</span>
+            <span class="cmd-text"
+              >const developer =
+              <span class="highlight">"Pranet Pattem"</span>;</span
+            >
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-number">2+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">20+</div>
+              <div class="stat-label">Projects Shipped</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">99%</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <a href="#work" class="btn btn-primary">
+              <span>View Projects</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="ide-window">
+            <div class="ide-bar">
+              <div class="traffic-lights">
+                <span class="light red"></span>
+                <span class="light yellow"></span>
+                <span class="light green"></span>
+              </div>
+              <div class="ide-tabs">
+                <div class="ide-tab active-tab">
+                  <i class="fab fa-react"></i>
+                  <span>App.tsx</span>
+                </div>
+                <div class="ide-tab">
+                  <i class="fab fa-css3-alt"></i>
+                  <span>styles.css</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ide-content">
+              <div class="line-numbers">
+                <span>1</span><span>2</span><span>3</span><span>4</span>
+                <span>5</span><span>6</span><span>7</span><span>8</span>
+                <span>9</span><span>10</span><span>11</span><span>12</span>
+                <span>13</span><span>14</span><span>15</span><span>16</span>
+              </div>
+              <div class="code-area">
+                <span class="comment"
+                  >// Building the future, one component at a time</span
+                >
+                <span class="kwd">import</span> <span class="var">React</span>
+                <span class="kwd">from</span> <span class="str">'react'</span>;
+                <span class="kwd">import</span> {
+                <span class="var">Innovation</span>,
+                <span class="var">Quality</span> } <span class="kwd">from</span>
+                <span class="str">'@core/values'</span>;
+
+                <span class="kwd">const</span>
+                <span class="func">Profile</span> = ()
+                <span class="kwd">=></span> { <span class="kwd">const</span>
+                <span class="var">user</span> = { <span class="key">name</span>:
+                <span class="str">'Pranet Pattem'</span>,
+                <span class="key">role</span>:
+                <span class="str">'Frontend Architect'</span>,
+                <span class="key">passion</span>:
+                <span class="str">'Pixel-perfect UI'</span>,
+                <span class="key">stack</span>: [<span class="str">'React'</span
+                >, <span class="str">'Next.js'</span>,
+                <span class="str">'TS'</span>] };
+
+                <span class="kwd">return</span> ( <span class="kwd">&lt;</span
+                ><span class="comp">ExceptionalExperiences</span>
+                <span class="prop">developer</span>={<span class="var"
+                  >user</span
+                >} <span class="kwd">/&gt;</span> ); };<span class="cursor"
+                  >_</span
+                >
+              </div>
+            </div>
+
+            <div class="ide-footer">
+              <span><i class="fas fa-code-branch"></i> main</span>
+              <span class="spacer"></span>
+              <span
+                ><i class="fas fa-circle success-dot"></i> TypeScript
+                React</span
+              >
+              <span>UTF-8</span>
+              <span>Ln 16, Col 3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-image-wrapper">
+            <div class="image-frame">
+              <img
+                src="images/PranetProfessionalPhoto.jpeg"
+                alt="Pranet Pattem"
+              />
+              <div class="frame-corner top-left"></div>
+              <div class="frame-corner bottom-right"></div>
+            </div>
+            <div class="experience-card">
+              <span class="exp-num">02</span>
+              <span class="exp-text">Years of<br />Excellence</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <div class="section-header">
+              <span class="section-label">02. ABOUT ME</span>
+              <h2 class="section-title">
+                Behind the <span class="gradient-text">Code</span>
+              </h2>
+            </div>
+
+            <div class="about-text">
+              <p>
+                Hello! I'm <span class="highlight-text">Pranet Pattem</span>, a
+                software engineer who enjoys bridging the gap between
+                engineering and design. My journey began when I tried to edit a
+                MySpace theme and accidentally fell in love with HTML & CSS.
+              </p>
+              <p>
+                Fast forward to today, and I've had the privilege of building
+                software for a
+                <span class="highlight-text">start-up</span>, a
+                <span class="highlight-text">corporation</span>, and a
+                <span class="highlight-text">digital design studio</span>.
+              </p>
+              <p>
+                I don't just write code; I solve problems. My focus is on
+                creating accessible, inclusive products and digital experiences
+                for a variety of clients. When I'm not at the computer, I'm
+                usually hanging out with my cat, reading sci-fi, or playing
+                video games.
+              </p>
+            </div>
+
+            <div class="signature-block">
+              <div class="signature-name">Pranet Pattem</div>
+              <div class="signature-role">Frontend Architect</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">03. EXPERTISE</span>
+          <h2 class="section-title">
+            Technical <span class="gradient-text">Arsenal</span>
+          </h2>
+          <p class="section-description">
+            A comprehensive toolkit for building exceptional digital products
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <div class="focus-card card-large">
+            <div class="card-bg-title">UI</div>
+            <div class="simulation-stage">
+              <div class="ui-mockup">
+                <div class="ui-header">
+                  <div class="ui-dot"></div>
+                  <div class="ui-dot"></div>
+                  <div class="ui-dot"></div>
+                </div>
+                <div class="ui-body">
+                  <div class="ui-toggle"><div class="toggle-circle"></div></div>
+                  <div class="ui-slider">
+                    <div class="slider-fill"></div>
+                    <div class="slider-knob"></div>
+                  </div>
+                  <div class="ui-btn">Submit</div>
+                </div>
+              </div>
+            </div>
+            <div class="card-label">
+              <h3>Frontend Engineering</h3>
+              <p>React • Next.js • TypeScript • Framer Motion</p>
+              <div class="card-tags">
+                <span class="tag">Component Design</span>
+                <span class="tag">State Management</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="focus-card">
+            <div class="card-bg-title">API</div>
+            <div class="simulation-stage">
+              <div class="terminal-log">
+                <div class="log-line">
+                  <span class="prompt">→</span>
+                  <span class="success">CONNECT</span> database_prod
+                </div>
+                <div class="log-line">
+                  <span class="prompt">→</span>
+                  <span class="warn">GET</span> /api/users
+                </div>
+                <div class="log-line">
+                  <span class="prompt">→</span>
+                  <span class="success">200</span> OK
+                  <span class="muted">(12ms)</span>
+                </div>
+                <div class="log-line blink">_</div>
+              </div>
+            </div>
+            <div class="card-label">
+              <h3>Backend Integration</h3>
+              <p>Node.js • Express • PostgreSQL • REST</p>
+            </div>
+          </div>
+
+          <div class="focus-card">
+            <div class="card-bg-title">OPT</div>
+            <div class="simulation-stage">
+              <div class="bar-chart">
+                <div class="bar-wrapper">
+                  <div class="bar b1"></div>
+                  <span class="bar-label">LCP</span>
+                </div>
+                <div class="bar-wrapper">
+                  <div class="bar b2"></div>
+                  <span class="bar-label">FID</span>
+                </div>
+                <div class="bar-wrapper">
+                  <div class="bar b3"></div>
+                  <span class="bar-label">CLS</span>
+                </div>
+                <div class="bar-wrapper">
+                  <div class="bar b4"></div>
+                  <span class="bar-label">FCP</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-label">
+              <h3>Performance</h3>
+              <p>Web Vitals • Lighthouse • Bundle Optimization</p>
+            </div>
+          </div>
+
+          <div class="focus-card card-large">
+            <div class="card-bg-title">DSGN</div>
+            <div class="simulation-stage">
+              <div class="palette-fan">
+                <div class="swatch s1"></div>
+                <div class="swatch s2"></div>
+                <div class="swatch s3"></div>
+                <div class="swatch s4"></div>
+              </div>
+            </div>
+            <div class="card-label">
+              <h3>Design Systems</h3>
+              <p>Figma • Tailwind • CSS-in-JS • Storybook</p>
+              <div class="card-tags">
+                <span class="tag">Token Management</span>
+                <span class="tag">Component Libraries</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-section">
+      <div class="marquee-content">
+        <span>FRONTEND ARCHITECTURE</span><span class="star">✦</span>
+        <span>UI/UX DESIGN</span><span class="star">✦</span>
+        <span>PERFORMANCE OPTIMIZATION</span><span class="star">✦</span>
+        <span>FULL STACK DEVELOPMENT</span><span class="star">✦</span>
+        <span>CREATIVE SOLUTIONS</span><span class="star">✦</span>
+        <span>FRONTEND ARCHITECTURE</span><span class="star">✦</span>
+        <span>UI/UX DESIGN</span><span class="star">✦</span>
+        <span>PERFORMANCE OPTIMIZATION</span><span class="star">✦</span>
+      </div>
+    </section>
+
+    <section id="work" class="section work-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">04. PORTFOLIO</span>
+                <h2 class="section-title">
+                    Featured <span class="gradient-text">Projects</span>
+                </h2>
+                <p class="section-description">
+                    Real-world applications solving problems in FinTech, Social Impact, and AI.
+                </p>
+            </div>
+            
+            <div class="projects-grid">
+                
+                <article class="project-card">
+                    <div class="project-number">01</div>
+                    <div class="img-box">
+                        <img src="images/Gemini_Generated_Image_9ff7m29ff7m29ff7.png" alt="Micro-Investment App">
+                        <div class="project-overlay">
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-box">
+                        <h3>Micro-Vest Platform</h3>
+                        <p>A FinTech web application that rounds up daily purchases to automatically invest the spare change into ETFs and SIPs. Features real-time portfolio tracking and secure payment gateway integration.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><span>View Project</span><i class="fas fa-arrow-right"></i></a>
+                            <a href="#" class="project-icon"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-icon"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="img-box">
+                        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&h=600&fit=crop" alt="Volunteering System">
+                        <div class="project-overlay">
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>JavaFX</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-box">
+                        <h3>Volunteer Connect</h3>
+                        <p>A comprehensive resource management system connecting volunteers with NGOs. Features include automated event scheduling, hour tracking, role-based dashboards, and impact reporting.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><span>View Project</span><i class="fas fa-arrow-right"></i></a>
+                            <a href="#" class="project-icon"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-icon"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">03</div>
+                    <div class="img-box">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop" alt="AI Sanskrit Project">
+                        <div class="project-overlay">
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>TensorFlow</span>
+                                <span>NLP</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-box">
+                        <h3>Sanskrit.AI Interface</h3>
+                        <p>An award-winning Hackathon project bridging classical linguistics with modern AI. Utilizes Natural Language Processing (NLP) models to analyze, translate, and preserve ancient Sanskrit texts.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><span>View Project</span><i class="fas fa-arrow-right"></i></a>
+                            <a href="#" class="project-icon"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-icon"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <span class="section-label">05. GET IN TOUCH</span>
+            <h2 class="section-title">
+              Let's Create <br />Something
+              <span class="gradient-text">Remarkable</span>
+            </h2>
+            <p class="contact-description">
+              I'm currently available for freelance projects and full-time
+              opportunities. Whether you have a question or just want to say hi,
+              my inbox is always open.
+            </p>
+
+            <div class="contact-details">
+              <div class="detail-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <span class="detail-label">Email : </span
+                  ><a href="mailto:hello@pranet.dev">hello@pranet.dev</a>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <span class="detail-label">Location : </span
+                  ><span>Mumbai, India</span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <span class="detail-label">Response Time : </span
+                  ><span>Within 24 hours</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/Pranet05"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/pranet-pattem-535695330/"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a
+                href="https://x.com/PranetPattem"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-twitter"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper">
+    <form action="https://formspree.io/f/xbdagakv" method="POST" class="contact-form">
+        
+        <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary full-width">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+        </button>
+    </form>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-left">
+            <div class="logo">
+              <span class="logo-bracket">&lt;</span>
+              <span class="logo-name">PRANET.PATTEM</span>
+              <span class="logo-bracket">/&gt;</span>
+            </div>
+            <p>Building exceptional digital experiences</p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>Navigation</h4>
+              <a href="#home">Home</a>
+              <a href="#about">About</a>
+              <a href="#skills">Expertise</a>
+              <a href="#work">Work</a>
+              <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-column">
+              <h4>Connect</h4>
+              <a href="https://github.com/Pranet05" target="_blank">GitHub</a>
+              <a
+                href="https://www.linkedin.com/in/pranet-pattem-535695330/"
+                target="_blank"
+                >LinkedIn</a
+              >
+              <a href="https://x.com/PranetPattem" target="_blank"
+                >X(Twitter)</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            © 2024 Pranet Pattem. Designed & Developed with
+            <span class="heart">♥</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function closeMenu() {
+        document.getElementById("nav-toggle").checked = false;
+      }
+
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      const header = document.querySelector(".header");
+      window.addEventListener("scroll", () => {
+        if (window.pageYOffset > 100) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("fade-in");
+            }
+          });
+        },
+        { threshold: 0.1 },
+      );
+
+      document
+        .querySelectorAll(
+          ".project-card, .hero-text, .hero-visual, .about-layout, .focus-card",
+        )
+        .forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
